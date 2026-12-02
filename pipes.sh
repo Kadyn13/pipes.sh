@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Modified by bjrdc for CMSC 362
 # pipes.sh: Animated pipes terminal screensaver.
 # https://github.com/pipeseroni/pipes.sh
 #
